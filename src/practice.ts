@@ -36,3 +36,11 @@ const labels: string[] = drinks.map(
   (drink) => `${drink.name} ${drink.price}원`,
 );
 console.log(labels);
+
+// spread syntax
+// const item = {a:1, b:2};
+// {...item} // {a:1, b:2}
+// {...item, b:3}  // {a:1, b:2, b:3} -> {a:1, b:3}
+
+// {menu:아아, quantity:1}
+// {...item, quantity:2} // {menu:아아, quantity:1, quantiry:2} -> {menu:아아, quantiry:2}

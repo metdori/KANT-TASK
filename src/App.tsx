@@ -17,7 +17,7 @@ function App() {
   function addMenu(menu: Menu) {
     setCart((prev) => {
       // 이전에 담긴 메뉴가 있는지 확인
-      const exists = prev.some((item) => item.menu.id == menu.id);
+      const exists = prev.some((item) => item.menu.id === menu.id);
       if (exists) {
         return prev.map((item) =>
           item.menu.id === menu.id
@@ -50,7 +50,7 @@ function App() {
           <section className="grid gap-4 sm:grid-cols-2">
             {/* 메뉴 카드 1장 */}
             {menus.map((menu) => (
-              <MenuCard key={menu.id} menu={menu} />
+              <MenuCard key={menu.id} menu={menu} onAdd={addMenu} />
             ))}
             {/*
               <MenuCard key=1 menu=menu1 />
@@ -63,8 +63,11 @@ function App() {
         {/* 오른쪽 1칸: 장바구니 */}
         <aside className="h-fit rounded-2xl bg-white p-5 shadow-sm">
           <h2 className="text-lg font-bold">장바구니</h2>
-          {/* 빈 장바구니 안내 */}
-          <p className="mt-2 text-stone-500">메뉴를 담아 보세요.</p>
+          {cart.map((item) => (
+            <p key={item.menu.id}>
+              {item.menu.name} x {item.quantity}
+            </p>
+          ))}
         </aside>
       </main>
     </div>
