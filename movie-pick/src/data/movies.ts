@@ -1,0 +1,88 @@
+import type { Movie } from "../types";
+
+export const movies: Movie[] = [
+  // 메인 영화
+  {
+    id: 1,
+    title: "오디세이",
+    year: 2026,
+    genre: "판타지",
+    runtime: 172,
+    ageRating: "15세",
+    status: "상영종료",
+    director: "크리스토퍼 놀란",
+    synopsis:
+      "트로이 전쟁을 승리로 이끈 영웅 오디세우스는 전쟁이 끝난 뒤 아내 페넬로페와 아들 텔레마코스가 기다리는 고향 이타카로 향한다. 하지만 신들의 분노와 끝없는 바다 위의 시련이 그의 앞을 가로막고, 10년에 걸친 귀환의 여정이 시작된다.",
+    cast: [
+      { name: "맷 데이먼", role: "오디세우스" },
+      { name: "톰 홀랜드", role: "텔레마코스" },
+      { name: "앤 해서웨이", role: "페넬로페" },
+      { name: "젠데이아", role: "아테나" },
+      { name: "로버트 패틴슨", role: "안티노우스" },
+    ],
+    reviews: [
+      {
+        id: 1,
+        author: "관객1",
+        rating: 5,
+        comment: "IMAX로 본 바다 장면이 압도적이었어요.",
+      },
+      {
+        id: 2,
+        author: "관객2",
+        rating: 4,
+        comment: "러닝타임이 길지만 지루할 틈이 없었습니다.",
+      },
+      {
+        id: 3,
+        author: "관객3",
+        rating: 5,
+        comment: "신화를 이렇게 현실감 있게 만들 수 있다니 놀라워요.",
+      },
+    ],
+    poster: "/posters/odyssey.jpg",
+  },
+  // 추천 영화 3편 (크리스토퍼 놀란 감독 작품)
+  {
+    id: 2,
+    title: "인터스텔라",
+    year: 2014,
+    genre: "SF",
+    runtime: 169,
+    ageRating: "12세",
+    status: "상영종료",
+    director: "크리스토퍼 놀란",
+    synopsis: "",
+    cast: [],
+    reviews: [],
+    poster: "/posters/interstellar.jpg",
+  },
+  {
+    id: 3,
+    title: "인셉션",
+    year: 2010,
+    genre: "액션",
+    runtime: 147,
+    ageRating: "12세",
+    status: "상영종료",
+    director: "크리스토퍼 놀란",
+    synopsis: "",
+    cast: [],
+    reviews: [],
+    poster: "/posters/inception.jpeg",
+  },
+  {
+    id: 4,
+    title: "오펜하이머",
+    year: 2023,
+    genre: "드라마",
+    runtime: 180,
+    ageRating: "15세",
+    status: "상영종료",
+    director: "크리스토퍼 놀란",
+    synopsis: "",
+    cast: [],
+    reviews: [],
+    poster: "/posters/oppenheimer.webp",
+  },
+];
