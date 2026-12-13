@@ -1,0 +1,95 @@
+[
+  {
+    "id": 1,
+    "title": "오디세이",
+    "year": 2026,
+    "genre": "판타지",
+    "runtime": 172,
+    "ageRating": "15세",
+    "status": "상영종료",
+    "director": "크리스토퍼 놀란",
+    "synopsis": "트로이 전쟁을 승리로 이끈 영웅 오디세우스는 전쟁이 끝난 뒤 아내 페넬로페와 아들 텔레마코스가 기다리는 고향 이타카로 향한다. 하지만 신들의 분노와 끝없는 바다 위의 시련이 그의 앞을 가로막고, 10년에 걸친 귀환의 여정이 시작된다.",
+    "cast": [
+      { "name": "맷 데이먼", "role": "오디세우스" },
+      { "name": "톰 홀랜드", "role": "텔레마코스" },
+      { "name": "앤 해서웨이", "role": "페넬로페" },
+      { "name": "젠데이아", "role": "아테나" },
+      { "name": "로버트 패틴슨", "role": "안티노우스" }
+    ],
+    "reviews": [
+      {
+        "id": 1,
+        "author": "관객1",
+        "rating": 5,
+        "comment": "IMAX로 본 바다 장면이 압도적이었어요."
+      },
+      {
+        "id": 2,
+        "author": "관객2",
+        "rating": 4,
+        "comment": "러닝타임이 길지만 지루할 틈이 없었습니다."
+      },
+      {
+        "id": 3,
+        "author": "관객3",
+        "rating": 5,
+        "comment": "신화를 이렇게 현실감 있게 만들 수 있다니 놀라워요."
+      }
+    ],
+    "poster": "/posters/odyssey.jpg"
+  },
+  {
+    "id": 2,
+    "title": "인터스텔라",
+    "year": 2014,
+    "genre": "SF",
+    "runtime": 169,
+    "ageRating": "12세",
+    "status": "상영종료",
+    "director": "크리스토퍼 놀란",
+    "synopsis": "황폐해진 지구에서 인류가 살아갈 새로운 행성을 찾기 위해, 전직 파일럿 쿠퍼는 가족을 남겨두고 웜홀 너머 우주로 떠난다.",
+    "cast": [
+      { "name": "매튜 매커너히", "role": "쿠퍼" },
+      { "name": "앤 해서웨이", "role": "브랜드" },
+      { "name": "제시카 차스테인", "role": "머피" }
+    ],
+    "reviews": [],
+    "poster": "/posters/interstellar.jpg"
+  },
+  {
+    "id": 3,
+    "title": "인셉션",
+    "year": 2010,
+    "genre": "액션",
+    "runtime": 147,
+    "ageRating": "12세",
+    "status": "상영종료",
+    "director": "크리스토퍼 놀란",
+    "synopsis": "타인의 꿈에 들어가 생각을 훔치는 전문가 코브는, 이번에는 생각을 훔치는 대신 누군가의 머릿속에 생각을 심는 위험한 임무를 맡는다.",
+    "cast": [
+      { "name": "레오나르도 디카프리오", "role": "코브" },
+      { "name": "조셉 고든레빗", "role": "아서" },
+      { "name": "엘리엇 페이지", "role": "아리아드네" }
+    ],
+    "reviews": [],
+    "poster": "/posters/inception.jpeg"
+  },
+  {
+    "id": 4,
+    "title": "오펜하이머",
+    "year": 2023,
+    "genre": "드라마",
+    "runtime": 180,
+    "ageRating": "15세",
+    "status": "상영종료",
+    "director": "크리스토퍼 놀란",
+    "synopsis": "제2차 세계대전 중 원자폭탄 개발 계획을 이끈 물리학자 오펜하이머가 겪는 성공과 고뇌, 그리고 그 이후의 이야기를 그린다.",
+    "cast": [
+      { "name": "킬리언 머피", "role": "J. 로버트 오펜하이머" },
+      { "name": "에밀리 블런트", "role": "키티 오펜하이머" },
+      { "name": "로버트 다우니 주니어", "role": "루이스 스트로스" }
+    ],
+    "reviews": [],
+    "poster": "/posters/oppenheimer.webp"
+  }
+]

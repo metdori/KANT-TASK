@@ -36,3 +36,20 @@ export type Movie = {
   reviews: Review[];
   poster: string;
 };
+// 불러오기 상태 : 불러오는 중 / 성공 / 실패
+export type LoadStatus = "loading" | "success" | "error";
+
+// 지금 보이는 화면 : 목록 / 상세
+export type ViewMode = "list" | "detail";
+
+// 리뷰 작성 폼 입력값 (id 는 코드가 만들어주니까 제외)
+export type ReviewInput = {
+  author: string; // 닉네임
+  rating: number; // 별점 1~5
+  comment: string; // 내용
+};
+// 장르 필터 선택값 : 장르 4개 또는 "전체"
+export type GenreOption = Genre | "전체";
+
+// 목록 탭 : 전체 / 찜
+export type Tab = "all" | "favorites";
